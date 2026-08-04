@@ -1,0 +1,5 @@
+print("OLÁ!")
+print(15)
+print(25*2)
+print(True)
+print(15.14)
