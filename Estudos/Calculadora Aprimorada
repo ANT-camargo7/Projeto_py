@@ -1,0 +1,116 @@
+quantidade_de_numeros = (int(input("Digite a quantidade de numeros que você quer que a sua conta tenha(O maximo de numeros é 5): ")))
+
+if quantidade_de_numeros > 1:
+    if quantidade_de_numeros ==  2:
+        numero1 = int(input("Digite um numero: "))
+        numero2 = int(input("Digite outro numero: "))
+        operador = input("Digite o operador que você quer aplicar nos numeros mencionados: ")
+        operadores = ["+","//","%","**","-","*","/"]
+        if operador in operadores:
+            if numero2 == 0 and operador in ["/","//","%"]:
+                print("ERRO! Não se pode dividir um numero por 0.")
+                resultado = "ERRO!"
+            if operador == "+":
+                resultado = numero1 + numero2
+            elif operador == "-":
+                resultado = numero1 - numero2
+            elif operador == "**":
+                resultado = numero1 ** numero2
+            elif operador == "//":
+             resultado= numero1//numero2
+            elif operador == "%":
+                resultado = numero1%numero2
+            elif operador == "/":
+                resultado = numero1/numero2
+            elif operador == "*":
+                resultado = numero1*numero2
+        else:
+            print("Operador inexistente.")
+        print(f"{numero1} {operador} {numero2} = {resultado}.")
+    elif quantidade_de_numeros == 3:
+            numero1 = int(input("Digite um numero: "))
+            numero2 = int(input("Digite outro numero: "))
+            numero3 = int(input("Digite outro numero: "))
+            operador = input("Digite o operador que você quer aplicar nos numeros mencionados: ")
+            operadores = ["+","//","%","**","-","*","/"]
+            if operador in operadores:
+                if numero2 == 0 and operador in ["/","//","%"]:
+                        print("ERRO! Não se pode dividir um numero por 0.")
+                        resultado = "ERRO!"
+                if operador == "+":
+                        resultado = numero1 + numero2 + numero3
+                elif operador == "-":
+                        resultado = numero1 - numero2 -numero3
+                elif operador == "**":
+                        resultado = numero1 ** numero2 ** numero3
+                elif operador == "//":
+                     resultado= numero1//numero2//numero3
+                elif operador == "%":
+                        resultado = numero1 % numero2 % numero3
+                elif operador == "/":
+                        resultado = numero1/numero2/numero3
+                elif operador == "*":
+                        resultado = numero1*numero2*numero3
+                else:
+                    print("Operador inexistente.")
+            print(f"{numero1} {operador} {numero2} {operador} {numero3} = {resultado}.")
+    elif quantidade_de_numeros == 4:   
+            numero1 = int(input("Digite um numero: "))
+            numero2 = int(input("Digite outro numero: "))
+            numero3 = int(input("Digite outro numero: "))
+            numero4 = int(input("Digite outro numero: "))
+            operador = input("Digite o operador que você quer aplicar nos numeros mencionados: ")
+            operadores = ["+","//","%","**","-","*","/"]
+            if operador in operadores:
+                if numero2 == 0 and operador in ["/","//","%"]:
+                        print("ERRO! Não se pode dividir um numero por 0.")
+                        resultado = "ERRO!"
+                if operador == "+":
+                        resultado = numero1 + numero2 + numero3 + numero4
+                elif operador == "-":
+                        resultado = numero1 - numero2 -numero3-numero4
+                elif operador == "**":
+                        resultado = numero1 ** numero2 ** numero3 **numero4
+                elif operador == "//":
+                     resultado= numero1//numero2//numero3//numero4
+                elif operador == "%":
+                        resultado = numero1 % numero2 % numero3%numero4
+                elif operador == "/":
+                        resultado = numero1/numero2/numero3/numero4
+                elif operador == "*":
+                        resultado = numero1*numero2*numero3*numero4
+                else:
+                    print("Operador inexistente.")
+            print(f"{numero1} {operador} {numero2} {operador} {numero3} {operador} {numero4} = {resultado}.")
+    elif quantidade_de_numeros == 5:
+            numero1 = int(input("Digite um numero: "))
+            numero2 = int(input("Digite outro numero: "))
+            numero3 = int(input("Digite outro numero: "))
+            numero4 = int(input("Digite outro numero: "))
+            numero5 = int(input("Digite outro numero: "))
+            operador = input("Digite o operador que você quer aplicar nos numeros mencionados: ")
+            operadores = ["+","//","%","**","-","*","/"]
+            if operador in operadores:
+                if numero2 == 0 and operador in ["/","//","%"]:
+                        print("ERRO! Não se pode dividir um numero por 0.")
+                        resultado = "ERRO!"
+                if operador == "+":
+                        resultado = numero1 + numero2 + numero3 + numero4 + numero5
+                elif operador == "-":
+                        resultado = numero1 - numero2 -numero3-numero4-numero5
+                elif operador == "**":
+                        resultado = numero1 ** numero2 ** numero3 **numero4**numero5
+                elif operador == "//":
+                     resultado= numero1//numero2//numero3//numero4//numero5
+                elif operador == "%":
+                        resultado = numero1 % numero2 % numero3%numero4%numero5
+                elif operador == "/":
+                        resultado = numero1/numero2/numero3/numero4/numero5
+                elif operador == "*":
+                        resultado = numero1*numero2*numero3*numero4*numero5
+    
+                else:
+                    print("Operador inexistente.")
+            print(f"{numero1} {operador} {numero2} {operador} {numero3} {operador} {numero4} {operador} {numero5}= {resultado}.")
+else:
+     print("Não é possivel fazer uma conta com apenas um numero.")
